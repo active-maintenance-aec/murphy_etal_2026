@@ -7,3 +7,6 @@ notes.md
 .Rproj.user/
 **/*.quarto_ipynb
 report/maintained/
+
+# Rendering README.qmd writes the report here too; the tracked copy is report/.
+/murphy_etal_2026_report.pdf

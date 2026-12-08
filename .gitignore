@@ -1,6 +1,9 @@
 original/
 original_extracted/
 maintained/archive_run/
+# The stripped pass's transcript, rewritten by every run; its package startup lines change
+# with each release. What it says is parsed into ground_truth/archive_run_status.csv.
+maintained/output/archive_run.log
 notes.md
 /.quarto/
 *_files/

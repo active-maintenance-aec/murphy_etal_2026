@@ -1,5 +1,6 @@
 # murphy_etal_2026/maintained/run_archive.R
-# Output: maintained/archive_run/ (gitignored), maintained/output/archive_claims.txt
+# Output: maintained/archive_run/ (gitignored), maintained/output/archive_run.log (gitignored),
+#   maintained/output/archive_claims.txt
 # Depends on: original_extracted/ (rebuilt by download_original.R)
 # Description: Copy the deposit to a scratch directory, strip every derived file, and run its own
 #   run_all.R there. About 13 minutes. Set MURPHY_REUSE_ARCHIVE_RUN=TRUE to reuse a finished run.
